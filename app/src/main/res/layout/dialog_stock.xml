@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp">
+    <TextView
+        android:id="@+id/d_error"
+        style="@style/VGI.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorError"
+        android:visibility="gone" />
+    <TextView
+        android:id="@+id/fs_info"
+        style="@style/VGI.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="" />
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/fs_kg_layout"
+        style="@style/VGI.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount added (kg)">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/fs_kg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/fs_cost_layout"
+        style="@style/VGI.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Cost (optional)">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/fs_cost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <TextView
+        android:id="@+id/fs_cost_note"
+        style="@style/VGI.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="A cost is also saved as a Nutrients &amp; fertilizer expense in Harvest &amp; Sales." />
+</LinearLayout>
+</ScrollView>

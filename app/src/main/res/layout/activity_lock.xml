@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
+        <ImageView android:layout_width="96dp" android:layout_height="96dp" android:layout_marginTop="40dp"
+            android:contentDescription="@null" android:src="@drawable/vgi_logo" />
+        <TextView style="@style/VGI.ScreenTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="VGI is locked" />
+        <TextView style="@style/VGI.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:layout_marginBottom="16dp" android:gravity="center"
+            android:text="Choose your name and enter your PIN." />
+        <TextView android:id="@+id/d_error" style="@style/VGI.Caption" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textColor="?attr/colorError" android:visibility="gone" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/lk_user_layout"
+            style="@style/VGI.Dropdown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User">
+            <AutoCompleteTextView
+                android:id="@+id/lk_user"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/lk_pin_layout"
+            style="@style/VGI.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="PIN">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/lk_pin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:inputType="numberPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/lk_unlock"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="Unlock" android:textAllCaps="false" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/lk_forgot"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="Forgot the PIN?" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

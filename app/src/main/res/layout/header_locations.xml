@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp">
+
+    <TextView
+        style="@style/VGI.SectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tag="edit"
+        android:text="@string/choose_environment"
+        app:drawableStartCompat="@drawable/ic_grid" />
+
+    <TextView
+        style="@style/VGI.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:tag="edit"
+        android:text="@string/environment_hint" />
+
+    <GridLayout
+        android:id="@+id/environment_grid"
+        android:tag="edit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:columnCount="2" />
+
+    <TextView
+        style="@style/VGI.SectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/your_locations"
+        app:drawableStartCompat="@drawable/ic_place" />
+
+    <TextView
+        android:id="@+id/empty_locations"
+        style="@style/VGI.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/no_locations"
+        android:textColor="@color/text_secondary" />
+</LinearLayout>

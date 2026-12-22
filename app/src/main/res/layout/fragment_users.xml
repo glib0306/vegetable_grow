@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+            <TextView android:id="@+id/uf_add" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_blue"
+                android:text="Add\nUser" app:drawableTopCompat="@drawable/ic_person" />
+            <TextView android:id="@+id/uf_pin" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_green"
+                android:text="My\nPIN" app:drawableTopCompat="@drawable/ic_lock" />
+            <TextView android:id="@+id/uf_lock_now" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_purple"
+                android:text="Lock\nNow" app:drawableTopCompat="@drawable/ic_lock" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Using the App As" app:drawableStartCompat="@drawable/ic_person" />
+            <LinearLayout android:id="@+id/uf_current" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="App Lock" app:drawableStartCompat="@drawable/ic_lock" />
+            <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/uf_lock"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:text="Ask for a PIN when the app opens" />
+            <TextView android:id="@+id/uf_lock_info" style="@style/VGI.Caption" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Users on This Phone" app:drawableStartCompat="@drawable/ic_grid" />
+            <LinearLayout android:id="@+id/uf_users" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Recent Activity" app:drawableStartCompat="@drawable/ic_calendar" />
+            <LinearLayout android:id="@+id/uf_activity" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="What Each Role Can Do" app:drawableStartCompat="@drawable/ic_info" />
+            <LinearLayout android:id="@+id/uf_roles" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:orientation="vertical" />
+            <TextView android:id="@+id/uf_note" style="@style/VGI.Caption" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

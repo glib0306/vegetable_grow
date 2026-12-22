@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="4dp">
+    <TextView
+        android:id="@+id/d_error"
+        style="@style/VGI.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorError"
+        android:visibility="gone" />
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/hs_name_layout"
+        style="@style/VGI.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Name, e.g. NFT rack 1">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/hs_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:inputType="textCapSentences" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/hs_location_layout"
+        style="@style/VGI.Dropdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Location">
+        <AutoCompleteTextView
+            android:id="@+id/hs_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/hs_type_layout"
+        style="@style/VGI.Dropdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="System type">
+        <AutoCompleteTextView
+            android:id="@+id/hs_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/hs_litres_layout"
+            style="@style/VGI.Input"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:hint="Reservoir (L)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/hs_litres"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/hs_sites_layout"
+            style="@style/VGI.Input"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Plant sites">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/hs_sites"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/hs_mist_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/hs_on_layout"
+                style="@style/VGI.Input"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:hint="Mist on (s)">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/hs_on"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:inputType="number" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/hs_off_layout"
+                style="@style/VGI.Input"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="Mist off (s)">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/hs_off"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:inputType="number" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/hs_row_err"
+        style="@style/VGI.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:textColor="?attr/colorError"
+        android:visibility="gone" />
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/hs_notes_layout"
+        style="@style/VGI.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes: pump, channels, nozzles (optional)">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/hs_notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:inputType="textCapSentences" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>
+</ScrollView>

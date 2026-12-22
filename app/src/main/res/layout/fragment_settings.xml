@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout android:id="@+id/users_card" style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:foreground="?attr/selectableItemBackground">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Users &amp; Access" app:drawableStartCompat="@drawable/ic_person" />
+            <TextView android:id="@+id/users_info" style="@style/VGI.Caption" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/settings_backup" app:drawableStartCompat="@drawable/ic_backup" />
+            <TextView android:id="@+id/backup_location" style="@style/VGI.Caption" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textIsSelectable="true" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                <TextView android:id="@+id/backup_now" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_green"
+                    android:text="@string/backup_now" app:drawableTopCompat="@drawable/ic_backup" />
+                <TextView android:id="@+id/restore" android:tag="edit" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_purple"
+                    android:text="@string/restore" app:drawableTopCompat="@drawable/ic_database" />
+                <TextView android:id="@+id/backup_copy" style="@style/VGI.ActionButton" android:background="@drawable/bg_tile_blue"
+                    android:text="Save\nCopy" app:drawableTopCompat="@drawable/ic_box" />
+            </LinearLayout>
+            <TextView style="@style/VGI.Body" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="Automatic backup" android:textStyle="bold" />
+            <RadioGroup android:id="@+id/auto_group" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/auto_off"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Off" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/auto_daily"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Daily" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/auto_weekly"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Weekly" />
+            </RadioGroup>
+            <TextView android:id="@+id/auto_info" style="@style/VGI.Caption" android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/settings_theme" app:drawableStartCompat="@drawable/ic_sun" />
+            <RadioGroup android:id="@+id/theme_group" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_dark"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theme_dark" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_light"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theme_light" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/theme_system"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/theme_system" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView style="@style/VGI.SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/settings_units" app:drawableStartCompat="@drawable/ic_ruler" />
+            <RadioGroup android:id="@+id/units_group" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/units_metric"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/units_metric" />
+                <com.google.android.material.radiobutton.MaterialRadioButton android:id="@+id/units_imperial"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/units_imperial" />
+            </RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal">
+            <ImageView android:layout_width="96dp" android:layout_height="96dp" android:contentDescription="@null"
+                android:src="@drawable/vgi_logo" />
+            <TextView style="@style/VGI.ScreenTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:text="@string/app_full_name" />
+            <TextView android:id="@+id/about_version" style="@style/VGI.Caption" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginTop="2dp" />
+            <TextView style="@style/VGI.Body" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:text="@string/about_text" android:textColor="@color/text_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

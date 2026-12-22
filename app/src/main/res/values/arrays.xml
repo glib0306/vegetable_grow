@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="container_shapes">
+        <item>Rectangular</item>
+        <item>Round (straight sides)</item>
+        <item>Round (tapered)</item>
+    </string-array>
+    <string-array name="irrigation_methods">
+        <item>Drip (90%)</item>
+        <item>Sprinkler (75%)</item>
+        <item>Manual (60%)</item>
+        <item>Hydroponic (95%)</item>
+    </string-array>
+</resources>

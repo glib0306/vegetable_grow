@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Report"
+                app:drawableStartCompat="@drawable/ic_chart" />
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/r_types"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                app:selectionRequired="true"
+                app:singleSelection="true" />
+            <TextView
+                android:id="@+id/r_type_info"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/r_env_layout"
+                style="@style/VGI.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Environment">
+                <AutoCompleteTextView
+                    android:id="@+id/r_env"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/r_period_layout"
+                style="@style/VGI.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Period">
+                <AutoCompleteTextView
+                    android:id="@+id/r_period"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/VGI.SectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="8dp"
+            android:text="Create as"
+            app:drawableStartCompat="@drawable/ic_add" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/r_pdf"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_red"
+                android:text="PDF"
+                app:drawableTopCompat="@drawable/ic_box" />
+            <TextView
+                android:id="@+id/r_xlsx"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_green"
+                android:text="Excel"
+                app:drawableTopCompat="@drawable/ic_grid" />
+            <TextView
+                android:id="@+id/r_csv"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_blue"
+                android:text="CSV"
+                app:drawableTopCompat="@drawable/ic_database" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Saved Reports"
+                app:drawableStartCompat="@drawable/ic_calendar" />
+            <LinearLayout
+                android:id="@+id/r_files"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/r_note"
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/hf_add" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_blue"
+                android:text="Add\nSystem"
+                app:drawableTopCompat="@drawable/ic_flask" />
+            <TextView
+                android:id="@+id/hf_alerts"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_purple"
+                android:text="Pump Alerts\n(Soon)"
+                app:drawableTopCompat="@drawable/ic_chip" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/hf_systems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="Saved on this device only. Tap a system's name for its actions. Solution pH, EC, water temperature and level are logged in Environment for the system's location. Ranges marked general guidance are common figures for vegetables, not crop-specific." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

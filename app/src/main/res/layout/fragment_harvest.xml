@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <GridLayout
+            android:id="@+id/h_summary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:columnCount="2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/h_add_harvest" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_green"
+                android:text="Record\nHarvest"
+                app:drawableTopCompat="@drawable/ic_leaf" />
+            <TextView
+                android:id="@+id/h_add_sale" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_gold"
+                android:text="Record\nSale"
+                app:drawableTopCompat="@drawable/ic_coins" />
+            <TextView
+                android:id="@+id/h_add_expense" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_purple"
+                android:text="Add\nExpense"
+                app:drawableTopCompat="@drawable/ic_box" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Batches and Stock"
+                app:drawableStartCompat="@drawable/ic_leaf" />
+            <LinearLayout
+                android:id="@+id/h_batches"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Expenses by Category"
+                app:drawableStartCompat="@drawable/ic_coins" />
+            <LinearLayout
+                android:id="@+id/h_expense_chart"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+                <com.vgi.core.ui.DonutChartView
+                    android:id="@+id/h_expense_donut"
+                    android:layout_width="130dp"
+                    android:layout_height="130dp" />
+                <LinearLayout
+                    android:id="@+id/h_expense_legend"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/h_expense_empty"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="No expenses recorded yet."
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recent Records"
+                app:drawableStartCompat="@drawable/ic_calendar" />
+            <LinearLayout
+                android:id="@+id/h_records"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="Records are saved on this device only. Long-press a record to delete it. Amounts use no currency symbol; enter them in your own currency." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

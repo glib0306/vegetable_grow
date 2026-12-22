@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/pf_location_layout"
+                style="@style/VGI.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Location">
+                <AutoCompleteTextView
+                    android:id="@+id/pf_location"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView
+                android:id="@+id/pf_crops"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/pf_check"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_purple"
+                android:text="Check\nSymptoms"
+                app:drawableTopCompat="@drawable/ic_search" />
+            <TextView
+                android:id="@+id/pf_scout" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_gold"
+                android:text="Add\nScouting"
+                app:drawableTopCompat="@drawable/ic_bug" />
+            <TextView
+                android:id="@+id/pf_treat" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_green"
+                android:text="Add\nTreatment"
+                app:drawableTopCompat="@drawable/ic_flask" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Current Problems"
+                app:drawableStartCompat="@drawable/ic_warning" />
+            <LinearLayout
+                android:id="@+id/pf_current"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scouting &amp; Treatments"
+                app:drawableStartCompat="@drawable/ic_bug" />
+            <LinearLayout
+                android:id="@+id/pf_records"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Symptom Checks"
+                app:drawableStartCompat="@drawable/ic_search" />
+            <LinearLayout
+                android:id="@+id/pf_diagnoses"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/pf_library"
+            style="@style/VGI.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pest &amp; Disease Library"
+                app:drawableStartCompat="@drawable/ic_school" />
+            <TextView
+                android:id="@+id/pf_library_info"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="Saved on this device only. Tap a record for details; long-press it to delete. Identification from photos is not available yet; the symptom checker matches what you tick against the library." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surfaces (light variant) -->
+    <color name="screen_top">#EEF7EF</color>
+    <color name="screen_bottom">#DDEFE0</color>
+    <color name="card_top">#FFFFFF</color>
+    <color name="card_bottom">#F2FAF3</color>
+    <color name="card_stroke">#B9DEC0</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="header_bg">#EEF7EF</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="divider">#D3E8D6</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F2E18</color>
+    <color name="text_secondary">#4B6B53</color>
+    <color name="accent">#1F9A33</color>
+    <color name="accent_soft">#3020A834</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <!-- Fixed brand colours (same in both themes) -->
+    <color name="launcher_background">#0A2E14</color>
+    <color name="tile_green_top">#3CCB47</color>
+    <color name="tile_green_bottom">#0E6A1D</color>
+    <color name="tile_green_stroke">#7CF08A</color>
+    <color name="tile_purple_top">#A25BFF</color>
+    <color name="tile_purple_bottom">#4B1C9E</color>
+    <color name="tile_purple_stroke">#C9A0FF</color>
+    <color name="tile_red_top">#EF4B45</color>
+    <color name="tile_red_bottom">#7E1212</color>
+    <color name="tile_red_stroke">#FF9A94</color>
+    <color name="tile_blue_top">#3196FF</color>
+    <color name="tile_blue_bottom">#0F3E8F</color>
+    <color name="tile_blue_stroke">#8CC4FF</color>
+    <color name="tile_teal_top">#17B3A6</color>
+    <color name="tile_teal_bottom">#09504A</color>
+    <color name="tile_teal_stroke">#7DE6DB</color>
+    <color name="tile_gold_top">#E8B90E</color>
+    <color name="tile_gold_bottom">#7A5600</color>
+    <color name="tile_gold_stroke">#FFE07A</color>
+
+    <color name="chart_green">#3DDC52</color>
+    <color name="chart_blue">#2FA8FF</color>
+    <color name="chart_gold">#F2C230</color>
+    <color name="chart_purple">#A66BFF</color>
+    <color name="chart_grey">#C9D3CB</color>
+    <color name="chart_red">#F0554F</color>
+
+    <color name="status_good">#2E9E3E</color>
+    <color name="status_warn">#C98A00</color>
+    <color name="status_bad">#D63B33</color>
+</resources>

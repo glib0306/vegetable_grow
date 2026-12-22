@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/VGI.Dropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Location">
+                <AutoCompleteTextView
+                    android:id="@+id/ef_location"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <TextView
+                android:id="@+id/ef_crops"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/ef_log" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_blue"
+                android:text="Log\nReadings"
+                app:drawableTopCompat="@drawable/ic_thermo" />
+            <TextView
+                android:id="@+id/ef_targets"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_gold"
+                android:text="Targets\nUsed"
+                app:drawableTopCompat="@drawable/ic_info" />
+            <TextView
+                android:id="@+id/ef_sensors" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_purple"
+                android:text="Import\nCSV"
+                app:drawableTopCompat="@drawable/ic_chip" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Latest Readings"
+                app:drawableStartCompat="@drawable/ic_thermo" />
+            <LinearLayout
+                android:id="@+id/ef_latest"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Last 30 Days"
+                app:drawableStartCompat="@drawable/ic_trend" />
+            <LinearLayout
+                android:id="@+id/ef_trend_none"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/ef_metrics"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:selectionRequired="true"
+                    app:singleLine="true"
+                    app:singleSelection="true" />
+            </HorizontalScrollView>
+            <com.vgi.core.ui.LineChartView
+                android:id="@+id/ef_chart"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+            <TextView
+                android:id="@+id/ef_trend_stats"
+                style="@style/VGI.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Readings Log"
+                app:drawableStartCompat="@drawable/ic_calendar" />
+            <LinearLayout
+                android:id="@+id/ef_log_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="Saved on this device only. Readings are typed in from your own meters; sensors cannot be connected yet. Tap an entry for details; long-press to delete." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

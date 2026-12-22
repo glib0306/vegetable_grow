@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/nf_sow" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_green"
+                android:text="Sow\nSeeds"
+                app:drawableTopCompat="@drawable/ic_leaf" />
+            <TextView
+                android:id="@+id/nf_lot" android:tag="edit"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_gold"
+                android:text="Add Seed\nLot"
+                app:drawableTopCompat="@drawable/ic_box" />
+            <TextView
+                android:id="@+id/nf_calc"
+                style="@style/VGI.ActionButton"
+                android:background="@drawable/bg_tile_blue"
+                android:text="Seeds\nNeeded"
+                app:drawableTopCompat="@drawable/ic_tools" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Due to Transplant"
+                app:drawableStartCompat="@drawable/ic_calendar" />
+            <LinearLayout
+                android:id="@+id/nf_due"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In the Nursery"
+                app:drawableStartCompat="@drawable/ic_leaf" />
+            <LinearLayout
+                android:id="@+id/nf_growing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seed Inventory"
+                app:drawableStartCompat="@drawable/ic_box" />
+            <LinearLayout
+                android:id="@+id/nf_lots"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/VGI.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView
+                style="@style/VGI.SectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Past Sowings"
+                app:drawableStartCompat="@drawable/ic_chart" />
+            <LinearLayout
+                android:id="@+id/nf_past"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/VGI.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="4dp"
+            android:text="Saved on this device only. Tap a sowing or seed lot for its actions; long-press to delete." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

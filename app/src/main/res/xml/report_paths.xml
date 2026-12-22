@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the reports folder is shareable, and the photos folder only for the camera app to write a new picture; the database and backups are never exposed. -->
+<paths>
+    <external-files-path name="reports" path="reports/" />
+    <files-path name="reports_internal" path="reports/" />
+    <files-path name="photos" path="photos/" />
+</paths>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glossy coloured tile: gradient body, bright rim, pressed state darkens. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <gradient android:angle="270" android:startColor="@color/tile_green_bottom" android:endColor="@color/tile_green_bottom" />
+            <stroke android:width="1.5dp" android:color="@color/tile_green_stroke" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <gradient android:angle="270" android:startColor="@color/tile_green_top" android:endColor="@color/tile_green_bottom" />
+                    <stroke android:width="1.5dp" android:color="@color/tile_green_stroke" />
+                    <corners android:radius="18dp" />
+                </shape>
+            </item>
+            <item android:left="2dp" android:right="2dp" android:top="2dp" android:bottom="2dp">
+                <shape>
+                    <gradient android:angle="270" android:startColor="#30FFFFFF" android:centerColor="#00FFFFFF" android:endColor="#00FFFFFF" />
+                    <corners android:radius="16dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

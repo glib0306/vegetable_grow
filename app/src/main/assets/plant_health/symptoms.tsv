@@ -1,0 +1,48 @@
+# code	group	label
+insects_underside	PESTS	Small soft insects clustered on leaf undersides or shoot tips
+white_flies	PESTS	Tiny white insects that fly up when the plant is touched
+caterpillars	PESTS	Caterpillars, eggs or green-black droppings on leaves
+beetles	PESTS	Beetles or their larvae on the leaves
+slime_trails	PESTS	Slime trails; damage appears overnight
+gnats	PESTS	Small dark flies around the soil or growing medium
+webbing	PESTS	Fine webbing on leaves or stems
+sticky	PESTS	Sticky honeydew or black sooty mould on leaves
+yellow_old	LEAVES	Yellowing that starts on older, lower leaves
+yellow_young	LEAVES	Yellowing of young upper leaves while the veins stay green
+yellow_between_veins_old	LEAVES	Yellowing between the veins of older leaves
+leaf_edges_brown	LEAVES	Brown, scorched edges on older leaves
+purple_leaves	LEAVES	Dull dark green leaves with a purple or reddish tint
+spots_rings	LEAVES	Brown spots with concentric rings, like a target
+spots_small_dark	LEAVES	Small dark or water-soaked spots
+spots_grey_center	LEAVES	Many small round spots with a grey or tan centre and a dark border
+spots_yellow_halo	LEAVES	Spots surrounded by a yellow halo
+angular_yellow	LEAVES	Angular yellow patches bounded by the leaf veins
+powder_white	LEAVES	White powdery coating on the leaf surface
+fuzz_underside	LEAVES	Grey, purple or white fuzz on leaf undersides
+grey_mold	LEAVES	Grey fuzzy mould on leaves, flowers or fruit
+large_dark_lesions	LEAVES	Large dark, greasy-looking patches that spread within days
+mosaic	LEAVES	Mottled light and dark green mosaic, distorted leaves
+curl	LEAVES	Leaves curled, cupped or puckered
+holes_chewed	LEAVES	Irregular holes chewed in leaves
+holes_small_shot	LEAVES	Many tiny round shot-holes in leaves
+skeletonized	LEAVES	Leaves eaten down to the veins or stripped
+tunnels	LEAVES	Winding pale tunnels or blotches inside the leaves
+stippling	LEAVES	Fine pale speckles (stippling) on the leaves
+silver_streaks	LEAVES	Silvery streaks or patches with tiny black specks
+tip_burn	LEAVES	Brown dead edges on the young inner leaves
+wilt_moist	PLANT	Wilting although the soil or medium is moist
+wilt_one_side	PLANT	Wilting or yellowing on one side of the plant or of a leaf
+brown_vascular	PLANT	Brown streaks inside the stem when it is cut lengthwise
+stem_lesion	PLANT	Dark sunken lesions on stems
+seedlings_collapse	PLANT	Seedlings collapse and fall over at the soil line
+cut_at_base	PLANT	Young plants cut off at soil level overnight
+borer_frass	PLANT	Sudden wilting of a vine with sawdust-like frass at its base
+stunted	PLANT	Stunted, slow growth
+root_galls	ROOTS	Knots or galls on the roots
+club_roots	ROOTS	Swollen, distorted 'clubbed' roots
+roots_brown_slimy	ROOTS	Brown, soft or slimy roots
+blossom_end	FRUIT	Dark sunken patch at the blossom end of fruit
+fruit_spots_sunken	FRUIT	Sunken or rotting spots on fruit
+fruit_cracks	FRUIT	Cracks in the fruit skin
+fruit_holes	FRUIT	Holes bored into fruit
+fruit_pale_patch	FRUIT	Pale, papery patch on the sun-facing side of fruit

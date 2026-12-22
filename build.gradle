@@ -1,0 +1,4 @@
+// Top-level build file. Groovy DSL only (SRS 2.1, rule 7).
+plugins {
+    id 'com.android.application' version '7.2.2' apply false
+}
